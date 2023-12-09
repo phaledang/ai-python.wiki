@@ -21,6 +21,5 @@ sudo apt-get update
 `sudo usermod -aG docker $USER`
 
 ## References
-[https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
-
-[https://gist.github.com/adamltyson/4f502bb326d69e845a92a934e23642e6](https://gist.github.com/adamltyson/4f502bb326d69e845a92a934e23642e6)
+* [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
+* [https://gist.github.com/adamltyson/4f502bb326d69e845a92a934e23642e6](https://gist.github.com/adamltyson/4f502bb326d69e845a92a934e23642e6)
