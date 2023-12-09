@@ -5,6 +5,7 @@
 * `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg`
 * `sudo chmod a+r /etc/apt/keyrings/docker.gpg`
 
+
 # Add the repository to Apt sources:
 `echo \
   "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \
@@ -13,6 +14,11 @@
 
 sudo apt-get update 
 `
+## Add user group
+`sudo apt-get install docker-ce docker-ce-cli containerd.io`
+
+`sudo usermod -aG docker $USER`
 
 ## References
 [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
+[https://gist.github.com/adamltyson/4f502bb326d69e845a92a934e23642e6](https://gist.github.com/adamltyson/4f502bb326d69e845a92a934e23642e6)
