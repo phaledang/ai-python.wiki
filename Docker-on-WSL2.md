@@ -14,9 +14,10 @@
 
 sudo apt-get update 
 `
-## Add user group
+## apt install docker-ce docker-ce-cli containerd.io
 `sudo apt-get install docker-ce docker-ce-cli containerd.io`
 
+## Add user group
 `sudo usermod -aG docker $USER`
 
 ## References
