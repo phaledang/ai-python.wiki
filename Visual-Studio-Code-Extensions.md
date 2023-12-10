@@ -10,12 +10,12 @@
 * [Windows 10 / Server (1803+)](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse), 
 * [macOS](https://support.apple.com/guide/mac-help/allow-a-remote-computer-to-access-your-mac-mchlp1066/mac) 
 * Create a [VM on Azure](https://docs.microsoft.com/azure/virtual-machines/linux/quick-create-portal?toc=%2fazure%2fvirtual-machines%2flinux%2ftoc.json).
+* Getting started(https://aka.ms/vscode-remote/ssh/tutorial) 
 
-Getting started
-[Follow the step-by-step tutorial](https://aka.ms/vscode-remote/ssh/tutorial) or if you have a simple SSH host setup, connect to it as follows:
+If you have a simple SSH host setup, connect to it as follows:
 
-Press F1 and run the Remote-SSH: Open SSH Host... command.
-Enter your user and host/IP in the following format in the input box that appears and press enter: user@host-or-ip or user@domain@host-or-ip
-If prompted, enter your password (but we suggest setting up [key based authentication](https://aka.ms/vscode-remote/ssh/key-based-auth)).
-After you are connected, use File > Open Folder to open a folder on the host.
-You can press F1 to bring up the Command Palette and type in Remote-SSH for a full list of available commands.
+* Press F1 and run the Remote-SSH: Open SSH Host... command.
+* Enter your user and host/IP in the following format in the input box that appears and press enter: user@host-or-ip or user@domain@host-or-ip
+* If prompted, enter your password (but we suggest setting up [key based authentication](https://aka.ms/vscode-remote/ssh/key-based-auth)).
+* After you are connected, use File > Open Folder to open a folder on the host.
+* You can press F1 to bring up the Command Palette and type in Remote-SSH for a full list of available commands.
