@@ -16,7 +16,8 @@ Open the integrated terminal in VS Code (View -> Terminal or `Ctrl+``). Navigate
 
 
 `python -m venv venv`
-`Activate the virtual environment:`
+
+##Activate the virtual environment:
 
 On Windows:
 
