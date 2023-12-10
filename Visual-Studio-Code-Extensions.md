@@ -1,4 +1,5 @@
 ## Remote SSH
+[https://code.visualstudio.com/docs/remote/ssh-tutorial](https://code.visualstudio.com/docs/remote/ssh-tutorial)
 ![image](https://github.com/phaledang/ai-python/assets/22444241/53d59a02-8004-4f3e-9a7a-961a1fc50f61)
 ![image](https://github.com/phaledang/ai-python/assets/22444241/3d477b42-c08c-49b2-91d5-30c238e1ce82)
 ![image](https://github.com/phaledang/ai-python/assets/22444241/b6cfac85-81d5-4844-b6c8-a96ab32f0f5f)
