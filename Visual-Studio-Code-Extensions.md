@@ -10,7 +10,7 @@
 * [Windows 10 / Server (1803+)](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse), 
 * [macOS](https://support.apple.com/guide/mac-help/allow-a-remote-computer-to-access-your-mac-mchlp1066/mac) 
 * Create a [VM on Azure](https://docs.microsoft.com/azure/virtual-machines/linux/quick-create-portal?toc=%2fazure%2fvirtual-machines%2flinux%2ftoc.json).
-* Getting started(https://aka.ms/vscode-remote/ssh/tutorial) 
+* Getting started (https://aka.ms/vscode-remote/ssh/tutorial) 
 
 If you have a simple SSH host setup, connect to it as follows:
 
