@@ -13,5 +13,23 @@ wsl.exe --import MyDistro D:\MyFolder D:\MyFolder\MyFile.tar.gz
 ### Launch the distribution:
 wsl.exe --distribution MyDistro
 
+
+
+### Shutdown everything: 
+`wsl.exe --shutdown`
+
+`Terminate a specific distro: `
+
+`wsl.exe -l -v`
+`wsl.exe -t <DistroName>`
+
+### Boot up the default distro (marked with *):
+
+wsl.exe
+
+### Boot up a specific distro:
+
+wsl.exe -d <DistroName>
+
 ## References
 [https://superuser.com/questions/1443995/how-to-move-ubuntu-on-windows-to-drive-d-or-other-drive](https://superuser.com/questions/1443995/how-to-move-ubuntu-on-windows-to-drive-d-or-other-drive)
