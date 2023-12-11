@@ -7,3 +7,4 @@ Welcome to the ai-python wiki!
 * 4. [[Some wsl commands]]
 * 5. [[Visual Studio Code Extensions]]
 * 6. [[Install miniconda]]
+* 7. [[Common issues]]
