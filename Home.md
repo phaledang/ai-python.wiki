@@ -6,3 +6,4 @@ Welcome to the ai-python wiki!
 * 3. [[Init project with Virtual environment and fast api]]
 * 4. [[Some wsl commands]]
 * 5. [[Visual Studio Code Extensions]]
+* 6. [[Install miniconda]]
