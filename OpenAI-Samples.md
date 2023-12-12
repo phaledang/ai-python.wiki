@@ -1,0 +1,1 @@
+[https://github.com/easonlai/azure_openai_langchain_sample/blob/main/README.md](https://github.com/easonlai/azure_openai_langchain_sample/blob/main/README.md)
