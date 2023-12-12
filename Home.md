@@ -9,3 +9,4 @@ Welcome to the ai-python wiki!
 * 6. [[Install miniconda]]
 * 7. [[Common issues]]
 * 8. [[nvm install]]
+* 9. [[yarn install]]
