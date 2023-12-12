@@ -10,3 +10,4 @@ Welcome to the ai-python wiki!
 * 7. [[Common issues]]
 * 8. [[nvm install]]
 * 9. [[yarn install]]
+* 10. [[OpenAI Samples]]
