@@ -3,6 +3,7 @@ npm install --global yarn
 
 ## Ubuntu
 `sudo npm install -g yarn`
+
 Ensure your Node.js version is up-to-date. Check the version with the command: 
 `node -v `
 Corepack requires Node.js 16.10 or later. If the output shows an older version, update Node.js.
