@@ -3,6 +3,7 @@ Welcome to the ai-python wiki!
 * 1. [[Add Ubuntu]]
 * 1. [[Docker on WSL2]]
 * 2. [[Start Docker on start up]]
+* 2. [[Docker compose]]
 * 3. [[Init project with Virtual environment and fast api]]
 * 4. [[Some wsl commands]]
 * 5. [[Visual Studio Code Extensions]]
