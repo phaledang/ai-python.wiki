@@ -14,6 +14,12 @@
 
 `rm -rf ~/miniconda3/miniconda.sh`
 
+### After installing, initialize your newly-installed Miniconda. 
+The following commands initialize for bash and zsh shells:
+
+~/miniconda3/bin/conda init bash
+~/miniconda3/bin/conda init zsh
+
 ## References:
 https://docs.conda.io/projects/miniconda/en/latest/index.html
 https://docs.conda.io/projects/miniconda/en/latest/index.html#quick-command-line-install
