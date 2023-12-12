@@ -8,4 +8,4 @@ Welcome to the ai-python wiki!
 * 5. [[Visual Studio Code Extensions]]
 * 6. [[Install miniconda]]
 * 7. [[Common issues]]
-*.8. [[nvm install]]
+* 8. [[nvm install]]
