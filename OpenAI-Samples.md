@@ -5,3 +5,5 @@
 
 ## Others
 https://www.datacamp.com/tutorial/chromadb-tutorial-step-by-step-guide
+
+https://www.kaggle.com/code/ilhansevval/langchain-and-openai-vector-embedding-q-a-system
