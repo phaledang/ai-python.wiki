@@ -12,3 +12,5 @@ Welcome to the ai-python wiki!
 * 8. [[nvm install]]
 * 9. [[yarn install]]
 * 10. [[OpenAI Samples]]
+* 11. [[Install requirement]]
+* 12. [[Load env file]]
