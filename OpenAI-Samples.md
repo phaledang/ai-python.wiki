@@ -1,4 +1,6 @@
-[https://www.youtube.com/watch?v=5NG8mefEsCU](https://www.youtube.com/watch?v=5NG8mefEsCU)
+## Video
+1. [https://www.youtube.com/watch?v=5NG8mefEsCU](https://www.youtube.com/watch?v=5NG8mefEsCU)
+1. https://www.youtube.com/watch?v=LhnCsygAvzY
 ## Git Samples
 1. [https://github.com/easonlai/azure_openai_langchain_sample/blob/main/README.md](https://github.com/easonlai/azure_openai_langchain_sample/blob/main/README.md)
 2. [https://github.com/Azure/azure-openai-samples/blob/main/quick_start/08_prompt_engineering.ipynb](https://github.com/Azure/azure-openai-samples/blob/main/quick_start/08_prompt_engineering.ipynb)
