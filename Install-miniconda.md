@@ -21,6 +21,12 @@ The following commands initialize for bash and zsh shells:
 
 `~/miniconda3/bin/conda init zsh`
 
+## Using
+1. `conda create -n bonbon_ass python=3.11`
+2. `conda activate bonbon_ass`
+3. `conda install -c conda-forge langchain`
+
+
 ## References:
 https://docs.conda.io/projects/miniconda/en/latest/index.html
 https://docs.conda.io/projects/miniconda/en/latest/index.html#quick-command-line-install
