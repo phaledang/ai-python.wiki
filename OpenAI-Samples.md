@@ -10,6 +10,7 @@
 * `git clone https://github.com/phaledang/clone-azure-openai-samples.git`
 * `git clone https://github.com/Azure/azure-openai-samples.git`
 * `git clone https://github.com/easonlai/azure_openai_langchain_sample.git`
+* `git clone https://github.com/hwchase17/chroma-langchain.git`
 ## Others
 https://www.datacamp.com/tutorial/chromadb-tutorial-step-by-step-guide
 
