@@ -1,4 +1,6 @@
+
 ## Steps
+* Install visual studio code on the windows computer
 * Open PowerShell run WSL or run WSL from the windows search bar to open the default ubuntu
 * Go to the folder on the ubuntu: `cd <folder name> `
 * Run `code .`
