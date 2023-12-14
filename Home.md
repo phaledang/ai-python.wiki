@@ -14,3 +14,4 @@ Welcome to the ai-python wiki!
 * 10. [[OpenAI Samples]]
 * 11. [[Install requirement]]
 * 12. [[Load env file]]
+* 13. [[pip install]]
