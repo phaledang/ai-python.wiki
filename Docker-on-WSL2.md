@@ -1,3 +1,5 @@
+This step is done on the WSL2 Ubuntu. 
+Open the ubuntu from start menu
 # Add Docker's official GPG key:
 * `sudo apt-get update`
 * `sudo apt-get install ca-certificates curl gnupg`
