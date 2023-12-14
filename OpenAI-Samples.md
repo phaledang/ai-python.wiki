@@ -6,6 +6,10 @@
 2. [https://github.com/Azure/azure-openai-samples/blob/main/quick_start/08_prompt_engineering.ipynb](https://github.com/Azure/azure-openai-samples/blob/main/quick_start/08_prompt_engineering.ipynb)
 3. https://github.com/hwchase17/chroma-langchain
 
+## Git Sample commands
+* `git clone https://github.com/phaledang/clone-azure-openai-samples.git`
+* `git clone https://github.com/Azure/azure-openai-samples.git`
+* `git clone https://github.com/easonlai/azure_openai_langchain_sample.git`
 ## Others
 https://www.datacamp.com/tutorial/chromadb-tutorial-step-by-step-guide
 
