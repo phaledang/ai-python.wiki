@@ -1,2 +1,6 @@
-## Install requirement file
-`pip install -r app/api/requirements.txt`
+## Install environemt
+* `sudo apt install python3-pip`
+* `pip install jupyterlab`
+* `pip install --user ipykernel`
+## Start jupiter lab
+* `jupiter lab`
