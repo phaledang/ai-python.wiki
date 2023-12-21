@@ -10,6 +10,7 @@ Welcome to the ai-python wiki!
 * 5. [[Visual Studio Code Extensions]]
 * 6. [[Install miniconda]]
 * 7. [[Common issues]]
+* 8. [[npm install]]
 * 8. [[nvm install]]
 * 9. [[yarn install]]
 * 10. [[OpenAI Samples]]
