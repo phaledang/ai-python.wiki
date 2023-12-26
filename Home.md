@@ -23,4 +23,5 @@ Welcome to the ai-python wiki!
 * 15. [[Select python kernel in visual studio code]]
 * 17. [[run az command on cloud shell]]
 * 18. [[Bot Framework Composer]] 
+* 19. [[Azure Notebook]]
 * 109. [[Other references]]
