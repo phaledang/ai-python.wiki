@@ -9,6 +9,7 @@ Welcome to the ai-python wiki!
 * 4. [[Some wsl commands]]
 * 5. [[Visual Studio Code Extensions]]
 * 6. [[Install miniconda]]
+* 6. [[Using docker with miniconda available]]
 * 6. [[Miniconda getting-started]]
 * 7. [[Common issues]]
 * 8. [[npm install]]
