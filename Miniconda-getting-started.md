@@ -1,3 +1,4 @@
+## Basic commands
 ### View version
 `conda --version`
 
@@ -37,8 +38,18 @@ If a package you want is located in another channel, such as conda-forge, you ca
 ### update conda to the latest version:
 
 `conda update conda`
+##Samples
+### Sample1: new environment name tf with TensorFlow installed
+conda create -n tf tensorflow
+conda activate tf
+
+### Sample1: new environment name tf-gpu-cuda9 with tensorflow-gpu cudatoolkit installed
+conda create -n tf-gpu-cuda9 tensorflow-gpu cudatoolkit=9.0
+conda activate tf-gpu-cuda9
 
 # Sources:
 https://conda.io/projects/conda/en/latest/user-guide/getting-started.html
+
+https://docs.anaconda.com/free/anaconda/applications/tensorflow/
 
 https://conda.io/projects/conda/en/latest/_downloads/843d9e0198f2a193a3484886fa28163c/conda-cheatsheet.pdf
