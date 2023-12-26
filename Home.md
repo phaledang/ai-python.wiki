@@ -21,3 +21,4 @@ Welcome to the ai-python wiki!
 * 13. [[pip install]]
 * 14. [[Open visual studio code from ubuntu folder]]
 * 15. [[Select python kernel in visual studio code]]
+* 17. [[run az command on cloud shell]]
