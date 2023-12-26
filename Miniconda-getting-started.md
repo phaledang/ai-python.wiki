@@ -40,3 +40,5 @@ If a package you want is located in another channel, such as conda-forge, you ca
 
 # Sources:
 https://conda.io/projects/conda/en/latest/user-guide/getting-started.html
+
+https://conda.io/projects/conda/en/latest/_downloads/843d9e0198f2a193a3484886fa28163c/conda-cheatsheet.pdf
