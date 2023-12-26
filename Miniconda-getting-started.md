@@ -38,7 +38,8 @@ If a package you want is located in another channel, such as conda-forge, you ca
 ### update conda to the latest version:
 
 `conda update conda`
-##Samples
+
+## Samples
 ### Sample1: new environment name tf with TensorFlow installed
 conda create -n tf tensorflow
 conda activate tf
