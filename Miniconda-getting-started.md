@@ -43,7 +43,7 @@ If a package you want is located in another channel, such as conda-forge, you ca
 conda create -n tf tensorflow
 conda activate tf
 
-### Sample1: new environment name tf-gpu-cuda9 with tensorflow-gpu cudatoolkit installed
+### Sample2: new environment name tf-gpu-cuda9 with tensorflow-gpu cudatoolkit installed
 conda create -n tf-gpu-cuda9 tensorflow-gpu cudatoolkit=9.0
 conda activate tf-gpu-cuda9
 
