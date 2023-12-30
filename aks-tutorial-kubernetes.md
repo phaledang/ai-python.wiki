@@ -5,7 +5,9 @@ Verify you have the Microsoft.OperationsManagement and Microsoft.OperationalInsi
 
 az provider show -n Microsoft.OperationsManagement -o table
 az provider show -n Microsoft.OperationalInsights -o table
+
 ## [[copilot steps]]
+
 ## Sources:
 https://learn.microsoft.com/en-us/azure/aks/tutorial-kubernetes-prepare-app
 
