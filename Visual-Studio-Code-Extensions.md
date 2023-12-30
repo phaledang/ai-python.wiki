@@ -1,4 +1,6 @@
-## remote-containers
+## Dev Containers
+
+The Dev Containers extension lets you use a [Docker container](https://docker.com/) as a full-featured development environment.
 https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers
 ## Remote SSH
 
