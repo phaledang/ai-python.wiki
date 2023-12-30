@@ -21,6 +21,10 @@ These Azure resource providers are required to support [Container insights](http
 
 `az provider register --namespace Microsoft.OperationalInsights`
 
+### Create resources
+
+az aks create --resource-group aks-demo --name aks-cluster-name --node-vm-size Standard_D3_v2 --enable-managed-identity --node-count 1 --enable-addons monitoring --enable-msi-auth-for-monitoring --generate-ssh-keys
+
 ## Copilot
 [[Copilot steps]]
 
