@@ -23,6 +23,7 @@ Welcome to the ai-python wiki!
 * 14. [[Open visual studio code from ubuntu folder]]
 * 15. [[Select python kernel in visual studio code]]
 * 17. [[install az]]
+* 17. [[run az locally]]
 * 17. [[run az command on cloud shell]]
 * 18. [[Bot Framework Composer]] 
 * 19. [[Azure Notebook]]
