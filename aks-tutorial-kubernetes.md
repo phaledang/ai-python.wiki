@@ -1,6 +1,10 @@
 ## Git
 git clone https://github.com/Azure-Samples/aks-store-demo.git
 ## Az
+### Using Cloudshell
+Go to [Azure](https://portal.azure.com/) , click on icon cloud shell to open Azure cloudshell
+<img width="508" alt="image" src="https://github.com/phaledang/ai-python/assets/22444241/13c8096a-889d-4111-916b-bc13f18540ce">
+
 ### Verify you have the Microsoft.OperationsManagement and Microsoft.OperationalInsights providers registered on your subscription. 
 These Azure resource providers are required to support [Container insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview). Check the registration status using the following commands:
 
@@ -8,6 +12,7 @@ These Azure resource providers are required to support [Container insights](http
 
 `az provider show -n Microsoft.OperationalInsights -o table`
 
+<img width="640" alt="image" src="https://github.com/phaledang/ai-python/assets/22444241/c3f85e26-e8da-45bb-b715-2321d31b4ff0">
 
 ### If they're not registered, register them using the following commands:
 
