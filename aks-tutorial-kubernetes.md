@@ -29,6 +29,11 @@ az group create --name myResourceGroup --location eastus
 
 az aks create -g myResourceGroup -n myAKSCluster --enable-managed-identity --node-count 1 --enable-addons monitoring --enable-msi-auth-for-monitoring  --generate-ssh-keys
 Argument '--enable-msi-auth-for-monitoring' is in preview and under development. Reference and support levels: https://aka.ms/CLI_refstatus
+## View resources on https://portal.azure.com/
+<img width="619" alt="image" src="https://github.com/phaledang/ai-python/assets/22444241/9ed86f4c-2c21-4f26-9c04-243da2a0e64f">
+
+<img width="616" alt="image" src="https://github.com/phaledang/ai-python/assets/22444241/862202fb-bf3a-4020-887d-209a7135368b">
+
 
 ## Copilot
 [[Copilot steps]]
