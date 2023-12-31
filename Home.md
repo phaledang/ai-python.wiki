@@ -27,4 +27,5 @@ Welcome to the ai-python wiki!
 * 17. [[run az command on cloud shell]]
 * 18. [[Bot Framework Composer]] 
 * 19. [[Azure Notebook]]
+* 20. [[Fix Edge invalid certificates]]
 * 109. [[Other references]]
