@@ -1,3 +1,4 @@
 * [[Create Container Registry: az acr create]]
 * [[Connect: az acr login]]
-* [[Hellow world: docker pull - push]]
+* [[Hello world: docker pull - push]]
+* [[Build image from dockerfile]]
