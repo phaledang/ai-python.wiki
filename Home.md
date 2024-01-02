@@ -4,6 +4,7 @@ Welcome to the ai-python wiki!
 * 1. [[Open Ubuntu]]
 * 1. [[Docker on WSL2]]
 * 1. [[k8s]]
+* 1. [[Azure container-registry]]
 * 2. [[Start Docker on start up]]
 * 2. [[Docker compose]]
 * 3. [[Init project with Virtual environment and fast api]]
