@@ -19,4 +19,4 @@ az acr create --name $registryName --resource-group $resourceGroup --sku Basic -
  "loginServer": "letestazureregistry.azurecr.io",
   "name": "letestazureregistry",
 
-<img width="427" alt="image" src="https://github.com/phaledang/ai-python/assets/22444241/4344bda1-e80f-4583-a2e0-4cc84123a9db">
+<img width="433" alt="image" src="https://github.com/phaledang/ai-python/assets/22444241/00bbc0bc-724b-496c-aa48-3e5fedbbd1b3">
