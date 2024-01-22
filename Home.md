@@ -3,6 +3,7 @@ Welcome to the ai-python wiki!
 * 1. [[Add Ubuntu]]
 * 1. [[Open Ubuntu]]
 * 1. [[Docker on WSL2]]
+* 1. [[wsl commands]]
 * 1. [[k8s]]
 * 1. [[Azure container-registry]]
 * 2. [[Start Docker on start up]]
