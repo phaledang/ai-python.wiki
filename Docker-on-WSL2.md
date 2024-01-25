@@ -3,6 +3,10 @@ Open the ubuntu from start menu
 
 sudo apt-get update
 
+## If there is network issue with "sudo apt-get update", run "sudo nano /etc/resolv.conf" to add 2 below lines in the file, ctrl X to save
+naneserver 8.8.8.8
+naneserver 1.1.1.1
+
 sudo apt-get install \
  apt-transport-https \
  ca-certificates \
