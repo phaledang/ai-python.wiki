@@ -25,6 +25,8 @@ The script defaults to installing the latest [long term support (LTS)](https://d
 
 ./dotnet-install.sh --channel 8.0
 
+`sudo snap install dotnet-sdk`
+
 * For more information, see [dotnet-install scripts reference](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script).
 
 * To enable .NET on the command line, see [Set environment variables system-wide](https://learn.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual#set-environment-variables-system-wide).
