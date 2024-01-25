@@ -32,4 +32,5 @@ Welcome to the ai-python wiki!
 * 18. [[Bot Framework Composer]] 
 * 19. [[Azure Notebook]]
 * 20. [[Fix Edge invalid certificates]]
+* 21. [[Install .net on ubuntu]]
 * 109. [[Other references]]
