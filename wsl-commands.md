@@ -100,6 +100,9 @@ wsl --distribution ubuntu-22.04 -u ledang
 
 cd /home/ledang
 
+## show ubuntu version: run PowerShell command on windows
+lsb_release -a
+
 # References
 https://learn.microsoft.com/en-us/windows/wsl/basic-commands
 
