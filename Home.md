@@ -5,6 +5,7 @@ Welcome to the ai-python wiki!
 * 1. [[Docker on WSL2]]
 * 1. [[Fix ubuntu network issues]]
 * 1. [[wsl commands]]
+* 1. [[wslconfig settings]]
 * 1. [[k8s]]
 * 1. [[Azure container-registry]]
 * 2. [[Start Docker on start up]]
