@@ -15,6 +15,9 @@ The script defaults to installing the latest [long term support (LTS)](https://d
 
 #### To install .NET Runtime instead of the SDK, use the --runtime parameter.
 
+<img width="484" alt="image" src="https://github.com/phaledang/ai-python/assets/22444241/319ad869-c117-47ce-8808-c65d4055cc4f">
+
+
 
 `./dotnet-install.sh --version latest --runtime aspnetcore`
 #### You can install a specific major version with the --channel parameter to indicate the specific version. The following command installs .NET 8.0 SDK.
