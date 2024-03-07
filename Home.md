@@ -7,6 +7,7 @@ Welcome to the ai-python wiki!
 * 1. [[wsl commands]]
 * 1. [[wslconfig settings]]
 * 1. [[k8s]]
+* 1. [[Install net sdk]]
 * 1. [[Azure container-registry]]
 * 2. [[Start Docker on start up]]
 * 2. [[Docker compose]]
