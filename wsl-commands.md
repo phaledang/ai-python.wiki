@@ -4,7 +4,7 @@ wsl --list
 
 output: Ubuntu-22.04 (Default)
 
-
+wsl.exe -l --all
 
 ### export
 wsl --export <Distro> <FileName>
