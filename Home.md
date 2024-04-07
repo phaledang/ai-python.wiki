@@ -36,3 +36,4 @@ Welcome to the ai-python wiki!
 * 20. [[Fix Edge invalid certificates]]
 * 21. [[Install .net on ubuntu]]
 * 109. [[Other references]]
+* 31. [[Azure OpenAI Notes]]
