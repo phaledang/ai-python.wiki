@@ -1,0 +1,1 @@
+1. [[Verify Azure OpenAI developer environment]]
