@@ -37,3 +37,4 @@ Welcome to the ai-python wiki!
 * 21. [[Install .net on ubuntu]]
 * 109. [[Other references]]
 * 31. [[Azure OpenAI Notes]]
+* 31. [[Copy wsl vhdx file]]
