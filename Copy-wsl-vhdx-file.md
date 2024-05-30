@@ -1,7 +1,7 @@
 ## File location:
 %userprofile%\AppData\Local\Packages\Canonical...\LocalState\ext4.vhdx. 
 
-Your %userprofile% is typically something like C:\Users\<username>.
+%userprofile% is C:\Users\<username>.
 
 ## Import
 From PowerShell: wsl --import-in-place <new_distro_name> <path_to_vhdx>
