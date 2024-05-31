@@ -27,7 +27,8 @@ The following commands initialize for bash and zsh shells:
 
 `~/miniconda3/bin/conda init zsh`
 
-Do the step "For changes to take effect, close and re-open your current shell"
+Do the step "For changes to take effect, close and re-open your current shell". Without running these steps, the next step of Using conda will be error
+
 ## Using
 1. `conda create -n your_env_name python=3.11`
 2. `conda activate your_env_name`
