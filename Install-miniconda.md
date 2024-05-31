@@ -29,8 +29,8 @@ The following commands initialize for bash and zsh shells:
 
 Do the step "For changes to take effect, close and re-open your current shell"
 ## Using
-1. `conda create -n bonbon_ass python=3.11`
-2. `conda activate bonbon_ass`
+1. `conda create -n your_env_name python=3.11`
+2. `conda activate your_env_name`
 3. `conda install -c conda-forge langchain`
 
 
