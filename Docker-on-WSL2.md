@@ -1,5 +1,8 @@
 This step is done on the WSL2 Ubuntu. 
-Open the ubuntu from start menu
+Open the ubuntu from start menu or use Powershell, run wsl to run the ubuntu
+copy the content from https://github.com/phaledang/ai-python/blob/main/docker%20install.txt to run
+
+Steps includes:
 
 sudo apt-get update
 
