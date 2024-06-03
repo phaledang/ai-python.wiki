@@ -1,3 +1,22 @@
+## Install Visual studio code on Windows
+https://code.visualstudio.com/Download
+
+## Add below extensions:
+### Docker
+https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh
+### Remote - Development extension pack
+https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack
+
+Includes four extensions:
+#### Remote - SSH 
+Work with source code in any location by opening folders on a remote machine/VM using SSH. Supports x86_64, ARMv7l (AArch32), and ARMv8l (AArch64) glibc-based Linux, Windows 10/Server (1803+), and macOS 10.14+ (Mojave) SSH hosts.
+#### Remote - Tunnels 
+Work with source code in any location by opening folders on a remote machine/VM using a VS Code Tunnel (rather than SSH).
+#### Dev Containers 
+Work with a separate toolchain or container based application by opening any folder mounted into or inside a container.
+#### WSL 
+Get a Linux-powered development experience from the comfort of Windows by opening any folder in the Windows Subsystem for Linux.
+
 ## Dev Containers
 
 The Dev Containers extension lets you use a [Docker container](https://docker.com/) as a full-featured development environment.
