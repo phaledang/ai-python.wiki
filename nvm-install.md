@@ -16,7 +16,8 @@ nvm install 18.17.1
 
 nvm use 18.17.1
 
-## On Windows, download file and install
+## On Windows, download files and install
+https://nodejs.org/en
 https://github.com/coreybutler/nvm-windows/releases
 
 
