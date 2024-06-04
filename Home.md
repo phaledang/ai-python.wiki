@@ -12,6 +12,7 @@ Welcome to the ai-python wiki!
 * 1. [[Azure container-registry]]
 * 2. [[Start Docker on start up]]
 * 2. [[Docker compose]]
+* 2. [[nvm on ubuntu]]
 * 3. [[Init project with Virtual environment and fast api]]
 * 4. [[Some wsl commands]]
 * 5. [[Visual Studio Code Extensions]]
