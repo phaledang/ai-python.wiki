@@ -39,3 +39,4 @@ Welcome to the ai-python wiki!
 * 109. [[Other references]]
 * 31. [[Azure OpenAI Notes]]
 * 31. [[Copy wsl vhdx file]]
+* 41. [[team app]]
