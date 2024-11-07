@@ -23,29 +23,5 @@ https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-
  
 If Team toolkit is not there, click on the … to show more tools
 
-
-
-
-
 References:
 [What is the Teams JavaScript client library? - Training | Microsoft Learn](https://learn.microsoft.com/en-us/training/modules/teams-toolkit-vsc-integrate-chat/02-what-teams-js-library)
-
-
-
-
-
-
-
-
-
-
-Installation complete. If you want to use this version, type
-
-nvm use 18.20.4
-PS C:\Windows\system32> nvm use 18.20.4
-
-
-
-
-npm install -g @microsoft/teamsapp-cli
-
