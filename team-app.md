@@ -1,3 +1,4 @@
+# Install team toolkit
 ## nvm for Windows
 https://github.com/coreybutler/nvm-windows/releases
 
@@ -16,8 +17,7 @@ npm install --save @microsoft/teams-js
 Install team toolkit extension
 https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension
 
-# In visual studio code
- 
+# Using team toolkit in visual studio code 
 ![image](https://github.com/user-attachments/assets/6685f890-cbfc-4982-9d2a-6c7194917053)
 ![image](https://github.com/user-attachments/assets/9cd3f876-d5a8-4870-a36a-8161f3b77953) 
  
