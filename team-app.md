@@ -3,8 +3,10 @@
 https://github.com/coreybutler/nvm-windows/releases
 
 ## Install and use node 18
-To install teamsapp-cli, use nvm to install and use node 18
+To install teamsapp-cli, use nvm to install and use node 18. Open Windows Powershell as Administrator and run below scripts
+
 `nvm install 18`
+
 `nvm use 18.20.4`
 
 ## install teamsapp-cli
