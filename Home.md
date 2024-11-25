@@ -40,3 +40,4 @@ Welcome to the ai-python wiki!
 * 31. [[Azure OpenAI Notes]]
 * 31. [[Copy wsl vhdx file]]
 * 41. [[team app]]
+*.42. [[git resolve conflict - mine]]
