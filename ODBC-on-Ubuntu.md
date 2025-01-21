@@ -50,8 +50,8 @@ odbcinst -q -d
 
 sudo nano /etc/odbc.ini
 
-# Add Configuration to database
-
+# Add Configuration to database, sample config
+```
 [MyAzureSQLDB]
 Driver = ODBC Driver 17 for SQL Server
 Server = your-server-name.database.windows.net
@@ -62,7 +62,7 @@ Password = your-password
 Encrypt = yes
 TrustServerCertificate = no
 
-
+```
 
 
 
