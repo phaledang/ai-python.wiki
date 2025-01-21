@@ -46,6 +46,7 @@ odbcinst -q -d
 
 
 # Update odbc.ini
+![image](https://github.com/user-attachments/assets/f95d452b-66a0-4270-8151-5a58132ce759)
 
 sudo nano /etc/odbc.ini
 
