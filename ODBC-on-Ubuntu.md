@@ -20,7 +20,7 @@ curl -sSL -O https://packages.microsoft.com/config/ubuntu/$(grep VERSION_ID /etc
 ```
 sudo dpkg -i packages-microsoft-prod.deb
 ```
-# Delete the file
+## Delete the file
 ```
 rm packages-microsoft-prod.deb
 ```
