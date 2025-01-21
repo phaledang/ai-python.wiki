@@ -42,3 +42,4 @@ Welcome to the ai-python wiki!
 * 41. [[team app]]
 * 42. [[git resolve conflict - mine]]
 * 51. [[ai code sample]]
+* 201. [[ODBC on Ubuntu]]
