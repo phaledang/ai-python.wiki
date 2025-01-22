@@ -65,7 +65,7 @@ TrustServerCertificate = no
 ```
 # If using Docker, add below lines into the DockerFile. 
 
-See [sample dockerfile](https://github.com/phaledang/ai-python/tree/main/samples/dockerfile%20with%20odbc) for details 
+See [dockerfile](https://github.com/phaledang/ai-python/tree/main/samples/dockerfile%20with%20odbc) for details 
 
 ```
 # install odbc
