@@ -63,7 +63,7 @@ Encrypt = yes
 TrustServerCertificate = no
 
 ```
-# If using Docker, the DockerFile should has odbc installed. 
+# If using Docker, the DockerFile should have odbc installed. 
 
 See [dockerfile](https://github.com/phaledang/ai-python/tree/main/samples/dockerfile%20with%20odbc) for details 
 
