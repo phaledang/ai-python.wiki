@@ -63,8 +63,28 @@ Encrypt = yes
 TrustServerCertificate = no
 
 ```
+# If using Docker, add below lines into the DockerFile. See [dockerfile](https://github.com/phaledang/ai-python/tree/main/samples/dockerfile%20with%20odbc)
+ for details 
 
+```
+# install odbc
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    curl \
+    apt-transport-https \
+    unixodbc \
+    unixodbc-dev \
+    odbcinst \
+    build-essential \
+    gcc \
+    && rm -rf /var/lib/apt/lists/*
 
+# Add the Microsoft repository for the ODBC driver
+RUN curl https://packages.microsoft.com/keys/microsoft.asc | apt-key add - && \
+    curl https://packages.microsoft.com/config/debian/10/prod.list > /etc/apt/sources.list.d/mssql-release.list && \
+    apt-get update && ACCEPT_EULA=Y apt-get install -y msodbcsql18
+
+```
 
 
 
