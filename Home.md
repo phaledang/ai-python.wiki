@@ -43,3 +43,4 @@ Welcome to the ai-python wiki!
 * 42. [[git resolve conflict - mine]]
 * 51. [[ai code sample]]
 * 201. [[ODBC on Ubuntu]]
+* 202 [[trivy]]
