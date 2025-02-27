@@ -44,3 +44,4 @@ Welcome to the ai-python wiki!
 * 51. [[ai code sample]]
 * 201. [[ODBC on Ubuntu]]
 * 202 [[trivy]]
+* 203 [[Upgrade Python]]
