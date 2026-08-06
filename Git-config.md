@@ -1,4 +1,4 @@
-# install
+# Install
 ## Update the package list:
 
 sudo apt update
