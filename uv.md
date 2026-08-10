@@ -1,0 +1,26 @@
+# 1. Install uv
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# 2. Reload your shell
+source ~/.bashrc
+
+# 3. Verify uv
+uv --version
+
+# 4. Go to your project
+cd api
+
+# 5. Delete old virtual environment if it exists
+rm -rf .venv
+
+# 6. Create a new Python 3.11 virtual environment
+uv venv --python 3.11 .venv
+
+# 7. Activate it
+source .venv/bin/activate
+
+# 8. Verify Python
+python --version
+
+# 9. Verify which Python is active
+which python
