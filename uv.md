@@ -24,3 +24,12 @@ python --version
 
 # 9. Verify which Python is active
 which python
+
+# 10.  Deactivate current virtual environment
+deactivate
+
+# 11. Delete the old environment
+rm -rf .venv
+
+# 12. Verify it was removed
+ls -la
