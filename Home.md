@@ -20,6 +20,7 @@ Welcome to the ai-python wiki!
 * 6. [[Install miniconda]]
 * 6. [[Using docker with miniconda available]]
 * 6. [[Miniconda getting-started]]
+* 6. [[uv]]
 * 7. [[Common issues]]
 * 8. [[npm install]]
 * 8. [[nvm install]]
