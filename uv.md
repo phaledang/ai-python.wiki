@@ -24,6 +24,10 @@ python --version
 
 # 9. Verify which Python is active
 which python
+# 10 Install requirement file
+
+uv pip install -r requirements.txt
+uv pip install -r requirements.dev.txt
 
 # 10.  Deactivate current virtual environment
 deactivate
