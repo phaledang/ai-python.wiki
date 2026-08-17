@@ -31,6 +31,10 @@ nvm install 24
 
 nvm use 24
 
+nvm install 26.6.0
+
+nvm use 26.6.0
+
 ## On Windows, download files and install
 https://nodejs.org/en
 https://github.com/coreybutler/nvm-windows/releases
