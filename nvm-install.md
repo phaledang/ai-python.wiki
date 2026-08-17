@@ -16,6 +16,9 @@ nvm install 18.17.1
 
 nvm use 18.17.1
 
+nvm install 26.6.0
+nvm use 26.6.0
+
 nvm install 18.18.0
 
 nvm use 18.18.0
