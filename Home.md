@@ -48,4 +48,5 @@ Welcome to the ai-python wiki!
 * 201. [[ODBC on Ubuntu]]
 * 202 [[trivy]]
 * 203 [[Upgrade Python]]
+* 204 [[github copilot]]
 * 1001 [[Reference]]
